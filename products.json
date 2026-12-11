@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Oxford Shirt",
+    "category": "Shirts",
+    "price": 1299,
+    "oldPrice": 1599,
+    "badge": "BESTSELLER",
+    "description": "A versatile button-down shirt designed for smart everyday dressing. Pair it with tailored trousers or your favourite denim.",
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=85",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Sky Blue"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Everyday Essential Tee",
+    "category": "T-Shirts",
+    "price": 699,
+    "oldPrice": 899,
+    "badge": "POPULAR",
+    "description": "A comfortable everyday tee with a clean silhouette. An easy base layer for casual looks.",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Modern Fit Trousers",
+    "category": "Trousers",
+    "price": 1499,
+    "oldPrice": 1899,
+    "badge": "NEW",
+    "description": "Modern fit trousers that bring a refined finish to both workday and weekend outfits.",
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=85",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "colors": [
+      "Beige",
+      "Black"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Textured Casual Shirt",
+    "category": "Shirts",
+    "price": 1199,
+    "oldPrice": 1499,
+    "badge": "",
+    "description": "A relaxed casual shirt with subtle texture. Made for effortless everyday styling.",
+    "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=85",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Cream",
+      "Olive"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Weekend Polo T-Shirt",
+    "category": "T-Shirts",
+    "price": 899,
+    "oldPrice": 1099,
+    "badge": "TRENDING",
+    "description": "A smart-casual polo that works just as well for a relaxed day out as it does for casual evenings.",
+    "image": "https://images.unsplash.com/photo-1627225924765-552d49cf47ad?auto=format&fit=crop&w=900&q=85",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Navy",
+      "White"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Relaxed Denim Jeans",
+    "category": "Jeans",
+    "price": 1699,
+    "oldPrice": 1999,
+    "badge": "",
+    "description": "A dependable denim essential with a relaxed everyday fit. Easy to dress up or down.",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "colors": [
+      "Blue",
+      "Dark Blue"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Smart Casual Jacket",
+    "category": "Jackets",
+    "price": 2499,
+    "oldPrice": 2999,
+    "badge": "LIMITED",
+    "description": "A clean outer layer that adds structure to your look. A versatile piece for changing seasons.",
+    "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=900&q=85",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Olive"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Classic Everyday Shirt",
+    "category": "Shirts",
+    "price": 1399,
+    "oldPrice": 1699,
+    "badge": "",
+    "description": "A timeless wardrobe staple with a neat finish and easy-to-style design.",
+    "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=85",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Blue"
+    ]
+  }
+]
